@@ -36,11 +36,13 @@ nav = [
     { "Services" = "deployment/services.md" },
     { "Cloudera Manager" = "deployment/cloudera-manager.md" },
     { "Clusters" = "deployment/clusters.md" },
+    { "Ranger Policies" = "deployment/ranger-policies.md" },
     { "Data Services" = "deployment/data-services.md" },
   ] },
   { "Operations" = [
     { "Accessing the Deployment" = "operations/README.md" },
     { "SSH Access" = "operations/ssh.md" },
+    { "Pause and Resume" = "operations/pause-resume.md" },
     { "Tear Down" = "operations/teardown.md" },
   ] },
   { "Reference" = [
