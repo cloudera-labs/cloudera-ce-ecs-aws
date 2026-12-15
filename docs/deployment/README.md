@@ -70,3 +70,13 @@ ansible-navigator run playbooks/ecs-cluster.yml -e @config.yml
 
 !!! tip "Next: Data Services"
     Once the ECS Control Plane is deployed, you can optionally provision Cloudera data services such as Cloudera AI, Data Engineering, and Data Warehouse. These are not part of the core deployment stages — see [Data Services](data-services.md) for details.
+
+## Apply Ranger Policies (Optional)
+
+Once the cluster is running, grant the `cdp-admins` and `cdp-users` groups access to its services through Apache Ranger:
+
+```bash
+ansible-navigator run playbooks/ranger-policies.yml -e @config.yml
+```
+
+The same playbook works for every cluster topology: it detects which services the cluster has and only applies the matching policies. See [Ranger Policies](ranger-policies.md) for details.
